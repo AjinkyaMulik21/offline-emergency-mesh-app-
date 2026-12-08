@@ -1,17 +1,28 @@
-# mesh_chat
+# Offline Emergency Mesh Communication App (Android Prototype)
 
-A new Flutter project.
+An offline peer-to-peer emergency SOS communication app built with **Flutter** and **Dart** for situations where mobile networks and internet connectivity fail.
 
-## Getting Started
+## Project Status
+> **Note:** This is currently an **Android-focused prototype (v1)**. iOS support is not available yet due to platform-level background/mesh networking differences and ongoing testing constraints.
 
-This project is a starting point for a Flutter application.
+## Key Features
+* **1-Tap Emergency SOS:** Trigger distress alerts quickly with category and blood group details.
+* **Automatic GPS Coordinates:** Attaches live latitude and longitude from the device's GPS sensor.
+* **Offline Mesh Relay:** Forwards messages across nearby devices via Bluetooth / Wi-Fi Direct without internet.
+* **Loop & Spam Control:** Uses TTL / hop-count limits and duplicate message checks to avoid broadcast storms.
+* **Local Storage:** Saves emergency logs locally using SQLite (`DBHelper`).
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
+* **Framework & Language:** Flutter, Dart
+* **Packages:** `nearby_connections`, `geolocator`, `sqflite`, `permission_handler`, `flutter_local_notifications`, `shared_preferences`
+* **Database:** SQLite
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Current Limitations & Future Scope
+* Currently targeted/tested for **Android** devices; iOS support is pending.
+* Multi-device real-world range, battery drain, and rescue gateway integration can be expanded further.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run (Android)
+1. Clone or download this repository.
+2. Open the project folder and run:
+   ```bash
+   flutter pub get
