@@ -620,10 +620,8 @@ class _EmergencyMeshAppState extends State<EmergencyMeshApp>
     final bool isSos =
         category != "CHAT" && category != "DIRECT" && category != "GENERAL";
 
-    // Normal chat mein sirf name jayega, SOS alerts mein Citizen Details (Blood Group) attach hongi
     final String senderDisplay = isSos ? "$userName ($bloodGroup)" : userName;
 
-    // Normal chat mein exact GPS attach karne ki zaroorat nahi hai (Privacy)
     final String gpsCoords = isSos ? _currentGps : "N/A";
 
     final String msgId = "${userName}_${DateTime.now().millisecondsSinceEpoch}";
@@ -897,7 +895,7 @@ class _EmergencyMeshAppState extends State<EmergencyMeshApp>
   Widget _buildBroadcastTab(int nodeCount) {
     return Column(
       children: [
-        // Purana Original Scanning Status Bar (Zero Link, Clean Red/Green UI)
+       
         Container(
           width: double.infinity,
           padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 16),
